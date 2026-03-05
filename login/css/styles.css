@@ -1,0 +1,373 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+}
+
+h1,
+h2,
+h3 {
+  color: #003366ff;
+}
+
+p {
+  color: #333;
+}
+
+/* Set the size of the logo */
+.logo img {
+  width: 180px; /* Ubah sesuai kebutuhan, misalnya 100px */
+  height: auto; /* Agar tinggi menyesuaikan dengan lebar gambar */
+}
+
+/* Optional: Adjust size for smaller screens (responsive design) */
+@media (max-width: 768px) {
+  .logo img {
+    width: 80px; /* Ukuran lebih kecil untuk layar kecil */
+  }
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #003366ff;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000; /* Make sure it stays on top of other elements */
+  transition: background-color 0.3s ease; /* Transition for background color */
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  height: 5vh;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.nav-links {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.nav-links a:hover {
+  color: #00a3e0ff;
+}
+
+/* Make navbar responsive */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+  }
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+  }
+  .nav-links li {
+    margin: 10px 0;
+  }
+}
+
+/* Header Section with Background Image */
+header {
+  background-image: url("../img/galon-header-3.webp");
+  background-size: cover;
+  background-position: center;
+  height: 80vh; /* Adjust the height as needed */
+  position: relative;
+  color: #ffffff;
+}
+
+.overlay {
+  background-color: rgba(
+    0,
+    52,
+    104,
+    0.7
+  ); /* Semi-transparent dark blue overlay */
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 48px;
+  margin: 0;
+  z-index: 1;
+}
+
+header p {
+  color: #ffffff;
+  font-size: 20px;
+  z-index: 1;
+  margin-top: 10px;
+}
+
+.container {
+  z-index: 2;
+}
+
+/* Ensure text visibility on smaller screens */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 32px;
+  }
+
+  header p {
+    font-size: 16px;
+  }
+}
+
+/* Section Styles */
+section {
+  padding: 40px 0;
+}
+
+/* CSS for About Section */
+.about {
+  display: flex; /* Menggunakan flexbox */
+  justify-content: center; /* Rata tengah secara horizontal */
+  align-items: center; /* Rata tengah secara vertikal (jika diperlukan) */
+  text-align: center; /* Rata tengah teks */
+  padding: 50px 0; /* Padding untuk memberikan ruang vertikal */
+  background-color: rgb(255, 255, 255); /* Background warna bergantian */
+}
+
+.about .container {
+  max-width: 800px; /* Batasi lebar maksimal konten */
+  margin: 0 auto; /* Tengah secara horizontal */
+}
+
+/* Container untuk service section */
+.services .container {
+  text-align: center; /* Rata tengah teks di dalam container */
+  margin: 0 auto; /* Agar container berada di tengah */
+  padding: 20px;
+}
+/* Container untuk layanan horizontal */
+.services-horizontal .container {
+  background-color: #c38383;
+  text-align: center;
+  margin: 0 auto;
+  width: 80%;
+  padding: 20px;
+}
+
+/* Flexbox untuk service item horizontal */
+.service-items-horizontal {
+  display: flex;
+  width: 24%;
+  justify-content: space-between; /* Jarak antar item merata */
+  align-items: center; /* Vertikal rata tengah */
+  gap: 30px; /* Jarak antar service item */
+  flex-wrap: nowrap; /* Jangan membungkus, tetap di satu baris */
+  margin: 20px;
+  align-self: center;
+}
+
+/* Style untuk item layanan */
+.service-item {
+  background-color: #f9f9f9;
+  padding: 20px;
+  flex: 1; /* Item fleksibel */
+  min-width: 250px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center; /* Rata tengah konten */
+}
+
+/* Hover effect untuk service item */
+.service-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading styling */
+.services-horizontal h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+/* Style untuk judul service */
+.service-item h3 {
+  color: #003366ff;
+  margin-bottom: 15px;
+}
+
+/* Style untuk teks deskripsi */
+.service-item p {
+  color: #333333;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 768px) {
+  .service-items-horizontal {
+    flex-direction: column; /* Di layar kecil, ubah jadi vertikal */
+  }
+}
+
+.contact .container {
+  text-align: center;
+}
+
+.contact ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.contact ul li {
+  font-size: 18px;
+  color: #003366;
+}
+
+/* Footer */
+.footer {
+  background-color: #003366ff; /* Warna utama */
+  color: #fff; /* Warna teks */
+  padding: 20px;
+  text-align: center; /* Rata tengah teks */
+}
+
+.footer p {
+  margin: 0;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+/* Login Container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: white;
+}
+
+/* Login Box */
+.login-box {
+  background-color: #f9f9f9;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #b91c1c; /* Warna utama */
+}
+
+.input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333333;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.login-button {
+  width: 100%;
+  padding: 10px;
+  background-color: #b91c1c; /* Warna sekunder */
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-button:hover {
+  background-color: #f43f5e; /* Warna hover */
+}
+
+.forgot-password {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.forgot-password a {
+  color: #b91c1c;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+/* Styling khusus untuk halaman dashboard */
+#profile,
+#orders,
+#status {
+  background-color: #f9f9f9;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 800px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#profile h2,
+#orders h2,
+#status h2 {
+  color: #003366ff;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#orders ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+#orders li {
+  background-color: #00a3e0ff;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+#status p {
+  text-align: center;
+  font-size: 18px;
+  color: #333;
+}
